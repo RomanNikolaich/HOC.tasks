@@ -1,0 +1,16 @@
+.theme-title {
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    color: #3de20a;
+    font-size: 24px;
+}
+
+.theme-btn {
+    width: 100px;
+    height: 40px;
+    background-color: rgb(11, 48, 48);
+    border-radius: 30px;
+    border: 2px solid rgb(97, 63, 12);
+    color: #0ac419;
+    font-size: 12px;
+    cursor: pointer;
+}
